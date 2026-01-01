@@ -4,7 +4,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 ENV TZ=Asia/Kolkata
 
 ARG NGROK_AUTHTOKEN="37fWNWtbAZPltjTbKpGQoxZSiQD_5kXXXeaKQjdeF69YzCYTz"
-ARG ROOT_PASSWORD="Darkboy336"
+ARG ROOT_PASSWORD="ngrok"
 
 # Install minimal tools and tzdata
 RUN apt-get update && \
